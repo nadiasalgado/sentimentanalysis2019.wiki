@@ -10,7 +10,7 @@ Under the name "Dave from IT", SentimentAnalysis2019 is a web-based application 
 
 SentimentAnalysis2019 achieves this by retrieving a certain number of tweets containing the topic, performing a sentiment analysis using a lexicon-based approach from Natural Language Processing (NLP) on the tweets retrieved and finally displaying an interactive graph of positively vs negatively vs neutrally opinionated tweets on the topic. SentimentAnalaysis2019 makes use of twitter API's to retrieve real tweets, NLP algorithms in Python and Python libraries to perform the sentiment analysis, HTML for the overall display of the application and results and Jhipster to host the application. 
 
-##Viewpoints
+## Viewpoints
 
 Functional:
 Our applications functional elements include the sentiment analysis done on the Tweets fetched from Twitter. We create a Twitter App in order to use Twitters API features. This will allow us to stream real time Tweets from Twitter in order to do the sentiment analysis on using a Python library called TextBlob. Once sentiment analysis is done, we use these results to draw graphs. 
