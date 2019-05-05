@@ -29,3 +29,22 @@ We use JHipster to host our application, this file is very large and contains ev
 
 Operational:
 Our system will be operated by the use of the system admins, we will control how the system is run and managed upon runtime and standby. 
+
+## **# 4+1 Architecture**
+
+# * Logical View:
+This view contains information about the various parts of the system. It is modelled with the sequence diagram as seen below.
+
+# * Process View:
+This view describes the concurrent processes within the system. It is modelled with the activity diagram as seen below.
+
+# * Development View:
+This view focuses on the software modules and subsystems. It is modelled with the component diagram as seen below.
+
+# * Physical View:
+This view describes the physical deployment of the system. It is modelled with the deployment diagram as seen below.
+
+# * Use case View:
+This view describes the functionality of the system as perceived by the outside world. It is modelled with the use case diagram as seen below.
+ 
+
