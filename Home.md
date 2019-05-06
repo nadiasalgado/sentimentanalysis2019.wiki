@@ -48,5 +48,6 @@ This view describes the physical deployment of the system. It is modelled with t
 
 **Use case View:**
 This view describes the functionality of the system as perceived by the outside world. It is modelled with the use case diagram as seen below.
+[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/UCD%20-%20Sprint%203.jpg|alt=UCD%20-%20Sprint%203]]
  
 
