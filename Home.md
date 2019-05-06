@@ -44,6 +44,7 @@ This view focuses on the software modules and subsystems. It is modelled with th
 
 **Physical View:**
 This view describes the physical deployment of the system. It is modelled with the deployment diagram as seen below.
+[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/Physical%20View.png|alt=Physical%20View]]
 
 **Use case View:**
 This view describes the functionality of the system as perceived by the outside world. It is modelled with the use case diagram as seen below.
