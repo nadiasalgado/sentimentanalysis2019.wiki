@@ -34,6 +34,7 @@ Our system will be operated by the use of the system admins, we will control how
 
 **Logical View:**
 This view contains information about the various parts of the system. It is modelled with the sequence diagram as seen below.
+[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/SequenceDiagram.jpg|alt=SequenceDiagram]]
 
 **Process View:**
 This view describes the concurrent processes within the system. It is modelled with the activity diagram as seen below.
