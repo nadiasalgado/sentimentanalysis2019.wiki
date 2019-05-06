@@ -40,6 +40,7 @@ This view describes the concurrent processes within the system. It is modelled w
 
 **Development View:**
 This view focuses on the software modules and subsystems. It is modelled with the component diagram as seen below.
+Component Diagram 1.jpg
 
 **Physical View:**
 This view describes the physical deployment of the system. It is modelled with the deployment diagram as seen below.
