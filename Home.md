@@ -1,10 +1,8 @@
 # Welcome to the sentimentanalysis2019 wiki!
 
-## What is Sentiment Analysis?
+## Basic description of the project 
 
 Sentiment Analysis is the process of computationally identifying and categorizing a piece of text, especially in order to determine whether the overall sentiment of the text is positive, negative, or neutral. 
-
-## sentimentanalysis2019
 
 Under the name "Dave from IT", SentimentAnalysis2019 is a web-based application designed to perform a sentiment analysis on tweets that contain particular keywords or topics entered by the user, in order to display the general sentiment of that particular topic.
 
@@ -29,4 +27,3 @@ We use JHipster to host our application, this file is very large and contains ev
 
 Operational:
 Our system will be operated by the use of the system admins, we will control how the system is run and managed upon runtime and standby. 
-
