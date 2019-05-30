@@ -33,7 +33,7 @@
 ### Process View:
 
 4. This view describes the concurrent processes within the system. It is modelled with the activity diagram as seen below.
-[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/ActivityDiagram.jpg|alt=ActivityDiagram]]
+[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/Process 1.png|alt=Process 1]]
 
 
 ### Scenarios:
