@@ -15,6 +15,10 @@
 
 [[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/DevelopmentDiagram.png|alt=DevelopmentDiagram]]
 
+### Logical View:
+
+2. 
+
 
 
 
