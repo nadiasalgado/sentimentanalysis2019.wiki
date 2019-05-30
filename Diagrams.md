@@ -1,3 +1,15 @@
+# This page describes the architecture of our software
+
+
+### Description of high-level sections:
+
+1. Below is a diagram of the high-level description of the event-based architecture of our software. It describes one actor (the user) whom triggers events. 
+
+[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/SequenceDiagram.jpg|alt=SequenceDiagram]]
+
+
+
+
 ## Viewpoints
 
 Functional:
