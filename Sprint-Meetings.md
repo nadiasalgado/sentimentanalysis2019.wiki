@@ -16,12 +16,45 @@ Monday 11 March 2019
 * Got JHipster running
 * Basic sentiment analysis done
 
-
-
 ### Daily Scrum: 
 * Refer to WhatsApp Chat 1
 
 ### Sprint Retrospective Meeting
 13 March 2019
-* We had to make changes to out Product Backlog as advised by our Product Owner
-* See product backlog on Taiga for changes 
+* We had to make changes to our Product Backlog as advised by our Product Owner
+* See product backlog on Taiga for changes
+* Spoke about doing our component and deployment diagrams
+
+### Backlog refinement meeting: 
+Refer to Taiga timeline 
+
+## Sprint 2:
+
+### Sprint Planning Meeting:
+15 March 2019
+* We fixed our coveralls badge
+* We had an option of hosting the WebApp online 
+* We spoke about doing rough drawings for architecture 
+* We fixed user Stories and tasks and acceptance criteria
+* We had issues of limiting the parameters to only universities, therefore included a search bar
+* We had to integrate our database 
+* We made Heroku accounts for easy share of code
+* Updated JHipster implementation with working database 
+* Activation e-mail working 
+* Dummy graph made
+* Basic test functions done
+
+### Daily Scrum:
+Refer to WhatsApp Chat 2
+
+### Sprint Retrospective Meeting:
+8 April 2019
+* We had a suggestion on moving forward with the sentiment analysis now 
+* We had a team talk to keep everyone motivated after huge database issues
+
+
+
+
+### Backlog refinement meeting: 
+Refer to Taiga timeline 
+
