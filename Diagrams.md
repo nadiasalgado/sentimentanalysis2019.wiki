@@ -7,7 +7,7 @@
 
 [[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/Event-Based.png|alt=Event-Based]]
 
-# Description of viewpoints:
+# Description of viewpoints (4+1 Architecture):
 
 ### Development View:
 
@@ -26,14 +26,14 @@
 
 ### Physical View:
 
-4. Below shows the deployment diagram showing all the devices interacting in the software system. 
+3. Below shows the deployment diagram showing all the devices interacting in the software system. 
 
 [[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/Physical View 1.png|alt=Physical View 1]]
 
 
 ### Scenarios:
 
-10. Below shows an example the user use case diagram showing the features available to the user. This view describes the functionality of the system as perceived by the outside world.
+99. Below shows an example the user use case diagram showing the features available to the user. This view describes the functionality of the system as perceived by the outside world.
 
 [[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/Use Case 1.png|alt=Use Case 1]]
 
@@ -58,7 +58,6 @@ We use JHipster to host our application, this file is very large and contains ev
 Operational:
 Our system will be operated by the use of the system admins, we will control how the system is run and managed upon runtime and standby. 
 
-## 4+1 Architecture
 
 
 **Process View:**
