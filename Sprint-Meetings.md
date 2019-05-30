@@ -3,7 +3,7 @@
 ## Sprint 1:
 
 ### Sprint Planning Meeting:
-Monday 11 March 2019
+11 March 2019
 * We spoke about what the end goals of the project are as well as how we would go about doing this 
 * We discussed possibility of using JHiptser to run our WebApp
 * We all got set up with Git and Taiga 
@@ -52,9 +52,35 @@ Refer to WhatsApp Chat
 * We had a suggestion on moving forward with the sentiment analysis now 
 * We had a team talk to keep everyone motivated after huge database issues
 
+### Backlog refinement meeting: 
+Refer to Taiga timeline 
 
+## Sprint 3:
 
+### Sprint Planing meeting:
+
+### Daily Scrum:
+Refer to WhatsApp Chat
+
+### Sprint Retrospective Meeting:
 
 ### Backlog refinement meeting: 
 Refer to Taiga timeline 
+
+## Sprint 4:
+
+### Sprint Planing meeting:
+
+
+### Daily Scrum:
+Refer to WhatsApp Chat
+
+### Sprint Retrospective Meeting:
+31 May 2019
+
+### Backlog refinement meeting: 
+Refer to Taiga timeline 
+
+
+
 
