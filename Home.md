@@ -30,26 +30,3 @@ We use JHipster to host our application, this file is very large and contains ev
 Operational:
 Our system will be operated by the use of the system admins, we will control how the system is run and managed upon runtime and standby. 
 
-## 4+1 Architecture
-
-**Logical View:**
-This view contains information about the various parts of the system. It is modelled with the sequence diagram as seen below.
-[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/SequenceDiagram.jpg|alt=SequenceDiagram]]
-
-**Process View:**
-This view describes the concurrent processes within the system. It is modelled with the activity diagram as seen below.
-[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/ActivityDiagram.jpg|alt=ActivityDiagram]]
-
-**Development View:**
-This view focuses on the software modules and subsystems. It is modelled with the component diagram as seen below.
-[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/Component%20Diagram%201.jpg|alt=Component%20Diagram%201]]
-
-**Physical View:**
-This view describes the physical deployment of the system. It is modelled with the deployment diagram as seen below.
-[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/Physical%20View.png|alt=Physical%20View]]
-
-**Use case View:**
-This view describes the functionality of the system as perceived by the outside world. It is modelled with the use case diagram as seen below.
-[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/UCD%20-%20Sprint%203.jpg|alt=UCD%20-%20Sprint%203]]
- 
-
