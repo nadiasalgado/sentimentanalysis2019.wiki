@@ -5,7 +5,7 @@
 
 1. Below is a diagram of the high-level description of the event-based architecture of our software. It describes one actor (the user) whom triggers events. 
 
-[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/Event-Based.png|alt=Event-Based]]
+diagrams/Event-Based.png
 
 # Description of viewpoints (4+1 Architecture):
 
