@@ -17,7 +17,7 @@ Monday 11 March 2019
 * Basic sentiment analysis done
 
 ### Daily Scrum: 
-* Refer to WhatsApp Chat 1
+* Refer to WhatsApp Chat
 
 ### Sprint Retrospective Meeting
 13 March 2019
@@ -45,7 +45,7 @@ Refer to Taiga timeline
 * Basic test functions done
 
 ### Daily Scrum:
-Refer to WhatsApp Chat 2
+Refer to WhatsApp Chat
 
 ### Sprint Retrospective Meeting:
 8 April 2019
