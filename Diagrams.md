@@ -19,10 +19,19 @@
 
 2. 
 
+3.
+
 
 ### Physical View:
 
 4. Below shows the deployment diagram showing all the devices interacting in the software system. 
+
+[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/Physical View 1.png|alt=Physical View 1]]
+
+
+### Scenarios:
+
+10. Below shows an example the user use case showing the features available to the user.
 
 [[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/Physical View 1.png|alt=Physical View 1]]
 
