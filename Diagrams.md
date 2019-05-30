@@ -46,7 +46,7 @@
 
 
 
-## Viewpoints
+## Viewpoints Description 
 
 Functional:
 Our applications functional elements include the sentiment analysis done on the Tweets fetched from Twitter. We create a Twitter App in order to use Twitters API features. This will allow us to stream real time Tweets from Twitter in order to do the sentiment analysis on using a Python library called TextBlob. Once sentiment analysis is done, we use these results to draw graphs. 
