@@ -58,11 +58,22 @@ Refer to Taiga timeline
 ## Sprint 3:
 
 ### Sprint Planing meeting:
+12 April 2019
+* Spoke about the diagrams 
+* Make a dummy graph 
+* Perform sentiment analysis not in python
+* Spoke to product owner about suggestion new ideas regarding linking issue
 
 ### Daily Scrum:
 Refer to WhatsApp Chat
 
 ### Sprint Retrospective Meeting:
+6 May 2019
+* Must fix our activity and component diagram
+* Combine use case diagrams
+* Had a team talk about motivation
+* Add points on Taiga
+
 
 ### Backlog refinement meeting: 
 Refer to Taiga timeline 
@@ -70,6 +81,13 @@ Refer to Taiga timeline
 ## Sprint 4:
 
 ### Sprint Planing meeting:
+17 May 2019
+* We decided to add points to taiga
+* Assign tasks to individuals
+* Clean Git
+* Do Diagrams
+* Do the sentiment analysis and link it to a real graph 
+* Graph interactions and tweet filters 
 
 
 ### Daily Scrum:
@@ -80,7 +98,6 @@ Refer to WhatsApp Chat
 
 ### Backlog refinement meeting: 
 Refer to Taiga timeline 
-
 
 
 
