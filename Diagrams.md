@@ -35,10 +35,15 @@
 4. This view describes the concurrent processes within the system. It is modelled with the activity diagram as seen below.
 [[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/Process 1.png|alt=Process 1]]
 
+5. This activity diagram shows how a user can interact with the system and the corresponding output.
+
+[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/Process 2.png|alt=Process 2]]
+
+
 
 ### Scenarios:
 
-99. Below shows an example the user use case diagram showing the features available to the user. This view describes the functionality of the system as perceived by the outside world.
+6. Below shows an example the user use case diagram showing the features available to the user. This view describes the functionality of the system as perceived by the outside world.
 
 [[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/Use Case 1.png|alt=Use Case 1]]
 
