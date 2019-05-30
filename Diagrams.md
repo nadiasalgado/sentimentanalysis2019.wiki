@@ -31,9 +31,9 @@
 
 ### Scenarios:
 
-10. Below shows an example the user use case showing the features available to the user.
+10. Below shows an example the user use case diagram showing the features available to the user. This view describes the functionality of the system as perceived by the outside world.
 
-[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/Physical View 1.png|alt=Physical View 1]]
+[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/Use Case 1.png|alt=Use Case 1]]
 
 
 
@@ -67,8 +67,4 @@ This view describes the concurrent processes within the system. It is modelled w
 [[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/ActivityDiagram.jpg|alt=ActivityDiagram]]
 
 
-
-**Use case View:**
-This view describes the functionality of the system as perceived by the outside world. It is modelled with the use case diagram as seen below.
-[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/UCD%20-%20Sprint%203.jpg|alt=UCD%20-%20Sprint%203]]
  
