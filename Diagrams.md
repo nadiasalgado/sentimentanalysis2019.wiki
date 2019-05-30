@@ -20,6 +20,14 @@
 2. 
 
 
+### Physical View:
+
+4. Below shows the deployment diagram showing all the devices interacting in the software system. 
+
+[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/Physical View 1.png|alt=Physical View 1]]
+
+
+
 
 
 ## Viewpoints
@@ -50,10 +58,6 @@ This view describes the concurrent processes within the system. It is modelled w
 [[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/ActivityDiagram.jpg|alt=ActivityDiagram]]
 
 
-
-**Physical View:**
-This view describes the physical deployment of the system. It is modelled with the deployment diagram as seen below.
-[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/Physical%20View.png|alt=Physical%20View]]
 
 **Use case View:**
 This view describes the functionality of the system as perceived by the outside world. It is modelled with the use case diagram as seen below.
