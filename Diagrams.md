@@ -30,6 +30,11 @@
 
 [[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/Physical View 1.png|alt=Physical View 1]]
 
+### Process View:
+
+4. This view describes the concurrent processes within the system. It is modelled with the activity diagram as seen below.
+[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/ActivityDiagram.jpg|alt=ActivityDiagram]]
+
 
 ### Scenarios:
 
@@ -58,11 +63,6 @@ We use JHipster to host our application, this file is very large and contains ev
 Operational:
 Our system will be operated by the use of the system admins, we will control how the system is run and managed upon runtime and standby. 
 
-
-
-**Process View:**
-This view describes the concurrent processes within the system. It is modelled with the activity diagram as seen below.
-[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/ActivityDiagram.jpg|alt=ActivityDiagram]]
 
 
  
