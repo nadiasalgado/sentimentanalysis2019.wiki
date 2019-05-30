@@ -10,20 +10,3 @@ SentimentAnalysis2019 achieves this by retrieving a certain number of tweets con
 
 
 The SentimentAnalysis2019 application is particularly useful for the marketing and sales departments of institutions as an analysis may be performed on topics, particular to the institutions line of business, in order to view the general consensus of the topic and thus react accordingly.
-
-## Viewpoints
-
-Functional:
-Our applications functional elements include the sentiment analysis done on the Tweets fetched from Twitter. We create a Twitter App in order to use Twitters API features. This will allow us to stream real time Tweets from Twitter in order to do the sentiment analysis on using a Python library called TextBlob. Once sentiment analysis is done, we use these results to draw graphs. 
-
-Information:
-We store information about users registering and logging in to our application in a database, we also store other information such as the tweets fetched from Twitter in an array. The management of our information within the database is done using JHipster automatically, managing the information in the array is also done dynamically. 
-
-Concurrency:
-The elements that work at the same time include: When registering and logging in to your account, usernames, passwords and emails are saved automatically into the database back-end. When the user is moved to the home page, we use routing within JHipster to load the home page and show a graph with the sentiment analysis results. The sentiment analysis runs in the background and outputs three percentages which get sent to the graph. The graph ca be interacted with in many ways to provide some functionality. 
-
-Development:
-We use JHipster to host our application, this file is very large and contains everything we need in terms of hosting our project online. It included the database configurations as well as the basic login page to a whole lot more features. We also code in python to do the sentiment analysis on the streamed Tweets. We also have included our deployment and component diagrams in our documentation to show our progress in that aspect. 
-
-Operational:
-Our system will be operated by the use of the system admins, we will control how the system is run and managed upon runtime and standby. 
