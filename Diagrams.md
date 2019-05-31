@@ -42,7 +42,7 @@ The Activity diagrams describe the summary and full processes of the software sy
 
 7. This Sequence diagram how the keyword search parameter is updated.
 
-[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/diagrams/SequenceDiagram.jpg]]
+[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/diagrams/SequenceDiagramm.jpg]]
 
 ### Scenarios:
 
