@@ -31,6 +31,7 @@
 ### Process View:
 
 The Activity diagrams describe the summary and full processes of the software system. 
+
 5. This Activity diagram depicts a summary of how a user will be able to view the results of a sentiment search. 
 
 [[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/diagrams/SummaryProcessDiag.png]]
