@@ -42,8 +42,6 @@ The Activity diagrams describe the summary and full processes of the software sy
 
 7. This Sequence diagram how the keyword search parameter is updated. 
 
-[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/diagrams/SequenceDiagram.jpg]]
-
 ### Scenarios:
 
 8. Below shows an example of the user use case diagram showing the features available to the user. This view describes the functionality of the system as perceived by the outside world.
