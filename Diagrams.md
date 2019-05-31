@@ -18,13 +18,9 @@
 
 ### Logical View:
 
-2. This view contains information about the various parts of the system. It is modelled with the sequence diagram as seen below.
-#1
-[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/diagrams/SummaryProcessDiag.png]]
-#2
+2. This view contains the state diagram showing the different states of the web application when in use.
 
-[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/diagrams/SystemProcessDiagram.png]]
-
+[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/diagrams/StateDiagram.png]]
 
 ### Physical View:
 
