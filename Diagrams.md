@@ -24,9 +24,9 @@
 
 ### Physical View:
 
-3. Below shows the deployment diagram showing all the devices interacting in the software system. 
+3. The deployment diagram shows all the devices interacting in the software system. 
 
-[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/Physical View 1.png|alt=Physical View 1]]
+[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/diagrams/DeploymentDiagramLatest.png]]
 
 ### Process View:
 
