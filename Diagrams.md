@@ -44,9 +44,7 @@ The Activity diagrams describe the summary and full processes of the software sy
 
 7. Below shows an example of the user use case diagram showing the features available to the user. This view describes the functionality of the system as perceived by the outside world.
 
-[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/Use Case 1.png|alt=Use Case 1]]
-
-
+[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/diagrams/UCD-Final.png]]
 
 
 
