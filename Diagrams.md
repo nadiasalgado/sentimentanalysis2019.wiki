@@ -12,36 +12,36 @@
 
 ### Development View:
 
-1. Below is a diagram showing our software system different components. Our system has 4 different components. This view focuses on the software modules and subsystems. It is modelled with the component diagram as seen below. 
+2. Below is a diagram showing our software system different components. Our system has 4 different components. This view focuses on the software modules and subsystems. It is modelled with the component diagram as seen below. 
 
 [[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/diagrams/ComponentDiagram.png]]
 
 ### Logical View:
 
-2. This view contains the state diagram showing the different states of the web application when in use.
+3. This view contains the state diagram showing the different states of the web application when in use.
 
 [[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/diagrams/StateDiagram.png]]
 
 ### Physical View:
 
-3. The deployment diagram shows all the devices interacting in the software system. 
+4. The deployment diagram shows all the devices interacting in the software system. 
 
 [[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/diagrams/DeploymentDiagramLatest.png]]
 
 ### Process View:
 
-4. This view describes the concurrent processes within the system. It is modelled with the activity diagram as seen below.
-[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/Process 1.png|alt=Process 1]]
+The Activity diagrams describe the summary and full processes of the software system. 
+5. This Activity diagram depicts a summary of how a user will be able to view the results of a sentiment search. 
+[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/diagrams/SummaryProcessDiag.png]]
 
-5. This activity diagram shows how a user can interact with the system and the corresponding output.
+6. This activity diagram depicts a more detailed process of how a user will be to view the results of a sentiment search.
 
-[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/Process 2.png|alt=Process 2]]
-
+[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/diagrams/SystemProcessDiagram.png]]
 
 
 ### Scenarios:
 
-6. Below shows an example the user use case diagram showing the features available to the user. This view describes the functionality of the system as perceived by the outside world.
+7. Below shows an example of the user use case diagram showing the features available to the user. This view describes the functionality of the system as perceived by the outside world.
 
 [[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/Use Case 1.png|alt=Use Case 1]]
 
