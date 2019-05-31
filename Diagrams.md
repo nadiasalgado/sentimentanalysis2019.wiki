@@ -14,7 +14,7 @@
 
 1. Below is a diagram showing our software system different components. Our system has 4 different components. This view focuses on the software modules and subsystems. It is modelled with the component diagram as seen below. 
 
-[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/DevelopmentDiagram-2.png|alt=DevelopmentDiagram-2]]
+[[https://github.com/nadiasalgado/sentimentanalysis2019/blob/master/ sentimentanalysis2019/diagrams/ComponentDiagram.png]]
 
 ### Logical View:
 
